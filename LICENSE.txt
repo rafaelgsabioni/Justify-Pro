@@ -2,7 +2,7 @@ Justify Pro — Licença proprietária de uso gratuito
 Copyright © 2026 Rafael Sabioni. Todos os direitos reservados.
 
 1. Abrangência
-Esta licença abrange o Justify Pro 0.2.1 e as versões que expressamente adotarem estes termos. Ao instalar ou usar o plugin sob esta licença, você concorda com as condições abaixo.
+Esta licença abrange o Justify Pro 0.2.1, o Justify Pro 0.2.2 e as versões que expressamente adotarem estes termos. Ao instalar ou usar o plugin sob esta licença, você concorda com as condições abaixo.
 
 2. Uso permitido
 Rafael Sabioni concede a pessoas físicas e jurídicas uma licença gratuita, não exclusiva e intransferível para instalar e usar o plugin em vários computadores sob seu controle. O uso pode ser pessoal, educacional, profissional ou comercial, inclusive em projetos remunerados para clientes. Você pode entregar e comercializar os trabalhos produzidos com o plugin sem pagar royalties nem inserir créditos nas peças.
