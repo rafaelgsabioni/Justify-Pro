@@ -1,0 +1,17 @@
+Justify Pro — Licença proprietária de uso gratuito
+Copyright © 2026 Rafael Sabioni. Todos os direitos reservados.
+
+1. Abrangência
+Esta licença abrange o Justify Pro 0.2.1 e as versões que expressamente adotarem estes termos. Ao instalar ou usar o plugin sob esta licença, você concorda com as condições abaixo.
+
+2. Uso permitido
+Rafael Sabioni concede a pessoas físicas e jurídicas uma licença gratuita, não exclusiva e intransferível para instalar e usar o plugin em vários computadores sob seu controle. O uso pode ser pessoal, educacional, profissional ou comercial, inclusive em projetos remunerados para clientes. Você pode entregar e comercializar os trabalhos produzidos com o plugin sem pagar royalties nem inserir créditos nas peças.
+
+3. Distribuição e restrições
+Compartilhe o link oficial https://github.com/rafaelgsabioni/Justify-Pro com outros usuários. Sem autorização prévia por escrito do titular, é proibido revender, alugar, sublicenciar, redistribuir ou hospedar cópias do plugin ou do instalador, mesmo gratuitamente. Também é proibido modificar ou republicar o código, incorporá-lo em outros produtos ou remover avisos de autoria e licença do software.
+
+4. Direitos preservados
+Essas restrições não limitam direitos assegurados pela legislação aplicável, incluindo as exceções da Lei brasileira nº 9.609/1998, nem permissões decorrentes dos termos do GitHub dentro da plataforma. Esta licença não transfere a titularidade do software. Versões futuras poderão ter condições diferentes, inclusive pagas, sem alterar a gratuidade das versões já licenciadas por estes termos.
+
+5. Contato
+Para solicitar autorização adicional, abra uma issue em https://github.com/rafaelgsabioni/Justify-Pro/issues sem incluir informações confidenciais.
