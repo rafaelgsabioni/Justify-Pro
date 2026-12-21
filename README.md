@@ -4,7 +4,7 @@ Plugin para Adobe XD que distribui o espaço entre palavras para alinhar as duas
 
 ## Instalação
 
-1. [Baixe o Justify Pro 0.2.2](https://github.com/rafaelgsabioni/Justify-Pro/releases/download/v0.2.2/Justify-Pro-0.2.2.xdx).
+1. [Baixe o Justify Pro 0.2.3](https://github.com/rafaelgsabioni/Justify-Pro/releases/download/v0.2.3/Justify-Pro-0.2.3.xdx).
 2. Abra o arquivo .xdx com o Adobe XD e confirme a instalação.
 
 O plugin requer Adobe XD 34 ou superior.
@@ -30,7 +30,6 @@ Para editar o texto ou alterar a largura, selecione a cópia e escolha **Plugins
 
 Antes de abrir o arquivo, execute no PowerShell, na pasta do download, o comando abaixo e compare o resultado com o SHA-256 desta versão. Se os valores forem diferentes, descarte o arquivo e baixe-o novamente pela página oficial.
 
-    Get-FileHash .\Justify-Pro-0.2.2.xdx -Algorithm SHA256
+    Get-FileHash .\Justify-Pro-0.2.3.xdx -Algorithm SHA256
 
-    c15ff99bfa564930239086d3dba559fd124ff8b7d3930d7580219d2e8bafdc8b
-
+    4daae11cd1ab71281634020a8bab875bb9b73eddd3890fc905284b4d081a433f
