@@ -4,10 +4,14 @@ Plugin para Adobe XD que distribui o espaço entre palavras para alinhar as duas
 
 ## Instalação
 
-1. [Baixe o Justify Pro 0.4.0](https://github.com/rafaelgsabioni/Justify-Pro/releases/download/v0.4.0/Justify-Pro-0.4.0.xdx).
-2. Abra o arquivo .xdx com o Adobe XD e confirme a instalação.
+O Justify Pro 0.4.0 usa o mesmo arquivo `.xdx` no macOS e no Windows. Requer Adobe XD 34 ou superior.
 
-O plugin requer Adobe XD 34 ou superior.
+| Sistema | Download | Como instalar |
+| --- | --- | --- |
+| macOS | [Baixar para Mac](https://github.com/rafaelgsabioni/Justify-Pro/releases/download/v0.4.0/Justify-Pro-0.4.0.xdx) | No Finder, abra **Downloads** e clique duas vezes no arquivo `.xdx`. |
+| Windows | [Baixar para Windows](https://github.com/rafaelgsabioni/Justify-Pro/releases/download/v0.4.0/Justify-Pro-0.4.0.xdx) | No Explorador de Arquivos, abra **Downloads** e clique duas vezes no arquivo `.xdx`. |
+
+Confirme a instalação e abra um documento no XD. Procure **Plugins → Justify Pro**.
 
 ## Como usar
 
@@ -30,8 +34,16 @@ Selecione uma caixa de texto e escolha **Plugins → Justify Pro → Justificar 
 
 ## Conferir o instalador
 
-Antes de abrir o arquivo, execute no PowerShell, na pasta do download, o comando abaixo e compare o resultado com o SHA-256 desta versão. Se os valores forem diferentes, descarte o arquivo e baixe-o novamente pela página oficial.
+Na pasta do download, execute o comando do seu sistema e compare o resultado com o SHA-256 abaixo. Se os valores forem diferentes, descarte o arquivo e baixe-o novamente pela página oficial.
+
+**macOS · Terminal**
+
+    shasum -a 256 Justify-Pro-0.4.0.xdx
+
+**Windows · PowerShell**
 
     Get-FileHash .\Justify-Pro-0.4.0.xdx -Algorithm SHA256
+
+**SHA-256 da versão 0.4.0**
 
     9841cc2d4f9dd4ae37cf378f81d3be7276397bee1428f68ffe8662db46ae478b
